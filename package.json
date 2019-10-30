@@ -64,7 +64,7 @@
     "typeface-montserrat": "^0.0.75",
     "typography": "^0.16.19",
     "typography-theme-wordpress-2016": "^0.16.19",
-    "uglify-js": "1",
+    "uglify-js": "2",
     "url-regex": "^5.0.0",
     "uuid": "^3.3.3"
   },
@@ -85,10 +85,10 @@
     "jamstack-develop": "node createConfig.js && gatsby develop",
     "jamstack-build-local": "node createLocalConfig.js && gatsby build",
     "jamstack-build": "gatsby build",
-    "build": "gatsby build",
+    "build": "node init && gatsby build",
     "develop": "gatsby develop",
     "format": "prettier --write \"**/*.{js,jsx,json,md}\"",
-    "start": "npm run develop",
+    "start": "node init && npm run develop",
     "serve": "gatsby serve",
     "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing \""
   }
