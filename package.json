@@ -87,10 +87,10 @@
     "jamstack-develop": "node createConfig.js && gatsby develop",
     "jamstack-build-local": "node createLocalConfig.js && gatsby build",
     "jamstack-build": "gatsby build",
-    "build": "gatsby build",
+    "build": "node init && gatsby build",
     "develop": "gatsby develop",
     "format": "prettier --write \"**/*.{js,jsx,json,md}\"",
-    "start": "npm run develop",
+    "start": "node init && npm run develop",
     "serve": "gatsby serve",
     "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing \""
   }
