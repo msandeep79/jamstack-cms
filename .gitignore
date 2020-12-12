@@ -52,7 +52,6 @@ typings/
 *.tgz
 
 # dotenv environment variables file
-.env
 
 # gatsby files
 .cache/
@@ -86,4 +85,4 @@ aws-exports.js
 awsconfiguration.json
 
 # editor Files
-.vscode
+config.bat
